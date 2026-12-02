@@ -262,7 +262,7 @@ export default function ArabicLearningApp() {
       <aside className={`sidebar ${mobileMenuOpen ? "sidebar-open" : ""}`}>
         <div className="brand-lockup">
           <div className="brand-mark"><span>ل</span><Sparkles size={14} /></div>
-          <div><div className="brand-name">lughati<span>.</span></div><div className="brand-caption">ARABIC LEARNING SPACE</div></div>
+          <div><div className="brand-name">kallimi<span>.</span></div><div className="brand-caption">ARABIC LEARNING SPACE</div></div>
           <button className="icon-button sidebar-close" onClick={() => setMobileMenuOpen(false)} aria-label="Tutup menu"><X size={19} /></button>
         </div>
 
