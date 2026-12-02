@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Lughati — Belajar Bahasa Arab dengan AI",
+  title: "Kallimii — Belajar Bahasa Arab",
   description: "Platform pembelajaran maharah kalam untuk siswa MTs. Belajar kosakata, berlatih percakapan, dan berbicara bahasa Arab bersama AI.",
   icons: { icon: "/favicon.svg" },
 };
